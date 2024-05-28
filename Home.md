@@ -1,5 +1,6 @@
 ## Statuses
 In `res://resources/statuses/`
+
 To create a status you need : 
 1. A text for the tooltip formatted with [BBcode](https://docs.godotengine.org/en/stable/tutorials/ui/bbcode_in_richtextlabel.html)
 2. A textual unique identifier ("Spike", "Restrained", "Enrage")
@@ -8,6 +9,7 @@ To create a status you need :
 
 ## Effects
 In `res://effects/`
+
 Effects are the building blocks of a card. If the effect you want doesn't already exist, you have to create it first.
 If used by an enemy, you will need an icon for the intent (16x16 px). 
 
