@@ -19,3 +19,7 @@ You have to create 2 files :
     Here you assemble the effects in an array and use them in the `apply_effects` function.
 2. Resource (.tres in `res://characters/warrior/cards/rewards/`) :
     Copy another card resource and replace the script attached to it and other data in the editor.
+
+## Help with testing
+* Change `wave_max` to limit the number of waves per stages (`scenes\battle\enemy_spawner.gd` in the `_ready()` function)
+* Add newly created cards cards to the `characters\warrior\warrior_starting_deck.tres` Resource to have them in the deck at the start
